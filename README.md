@@ -21,6 +21,7 @@ I’m an engineering student interested in **cloud-native technologies and open-
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Aditya-Aryan-6914&show_icons=true&theme=radical" alt="stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aditya-Aryan-6914&theme=radical" alt="streak" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aditya-aryan-6914&bg_color=000000&color=7ffe00&line=00adfe&point=7ffe00&area=true&hide_border=true"/>
 </p>
 
 ## 🎯 Current Focus
